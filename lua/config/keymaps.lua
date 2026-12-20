@@ -6,6 +6,8 @@ local set = vim.keymap.set
 
 vim.keymap.set("n", "<leader>cd", "<cmd>Oil<CR>", { desc = "Oily Explorer" })
 vim.keymap.set("n", "<leader>u", "<cmd>Undotree<CR>", { desc = "Nvim Undotree" })
+vim.keymap.set("n", "<leader>bd", "<cmd>bdel<CR>", { desc = "Delete buffer" })
+
 
 local fzf = require("fzf-lua")
 

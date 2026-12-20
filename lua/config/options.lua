@@ -18,6 +18,8 @@ opt.smartcase = true
 opt.ignorecase = true
 opt.smartindent = true
 opt.completeopt = { "menu", "menuone", "noselect" }
+opt.undofile = true
+opt.undodir = vim.fn.expand("~/.vim/undodir")
 
 vim.diagnostic.config({
   virtual_text = true,
